@@ -127,8 +127,6 @@ Calibo_UC04_Final/
 ### Option B — Full Pipeline Reproduction (Python 3.12)
 Requires **Python 3.12** on macOS or Linux with roughly **4 GB free RAM** and **2 GB free disk space** (global seed `404` is fixed in [src/common.py](src/common.py)).
 
-The raw dataset is tracked with Git LFS. Install Git LFS before cloning, or run `git lfs pull` after cloning to fetch it.
-
 ```bash
 # 1. Verify packaged file sizes and SHA-256 checksums before running
 python3.12 check_integrity.py
