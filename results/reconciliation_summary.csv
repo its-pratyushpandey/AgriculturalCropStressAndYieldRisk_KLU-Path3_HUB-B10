@@ -1,0 +1,8 @@
+measure,count
+Delivered objects,500000
+Repeated deliveries removed,10000
+Distinct event IDs,490000
+Eligible observations,468421
+Unresolved event IDs,21579
+Outside decision view including repeats,31579
+Field review ceiling,70263

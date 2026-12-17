@@ -1,0 +1,12 @@
+area,status,evidence
+Notebook 1,Pass,"4 code cells, 10 tables, 1 figure"
+Notebook 2,Pass,"4 code cells, 7 tables, 1 figure"
+Notebook 3,Pass,"5 code cells, 12 tables, 2 figures"
+Notebook 4,Pass,"4 code cells, 7 tables, 1 figure"
+Notebook 5,Pass,"4 code cells, 6 tables, 1 figure"
+Reconciliation,Pass,"All 500,000 rows accounted for once, conflicts preserved, entity recovery audited, event keys unique"
+Time and grouping,Pass,"Four sensor histories and spatial patches rebuilt. Seven-day gaps, unseen plots, and group reasons checked"
+Predictions,Pass,"468,421 finite forecasts (B selected). Both bundles rescored on 180,098 held-out rows"
+Policy,Pass,"All five strategies recomputed in three views. All 21 daily caps checked, 70,263 replay IDs reconciled"
+Failures,Pass,46 failure runs including visual-fallback tests and 28 adversarial comparisons validated
+Dashboard payload,Pass,47 fields + 11884 queued 8x8 patches decoded and verified. No outcomes or raw notes

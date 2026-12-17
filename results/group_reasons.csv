@@ -1,0 +1,5 @@
+group_reason,rows,share
+assigned,403198,0.8607598719954912
+insufficient history,58800,0.1255281039919218
+outside training radius,4470,0.009542697701426708
+refits disagree,1953,0.00416932631116026

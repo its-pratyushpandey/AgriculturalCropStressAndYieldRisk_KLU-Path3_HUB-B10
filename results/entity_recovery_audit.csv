@@ -1,0 +1,5 @@
+entity_issue,raw_rows,canonical_or_eligible_rows,unique_plot_match,causal_prior_match,detail,policy
+Unverified farm (excluded),11021,10795,10795,10316,100% map to a unique G01-G08 plot farm on other days,Excluded (strict audit boundary; prevents unverified farm attribution)
+Unknown crop_type (retained),3657,3595,3595,3463,Eligible rows retained as unspecified crop_type,Retained as unspecified & flagged Partial evidence
+Unusable timestamp (excluded),12970,10784,10784,0,"Datable via plot (date - growth_day) origin, but event time unverified",Excluded (prevents unverified temporal ordering)
+Corrupted stress labels,10908,10685,0,0,"Tokens ('yes','no','1','0',2,None) have 22.5% positive-loss rate (random noise)",Treated as missing (random corruption; coercion would corrupt labels)

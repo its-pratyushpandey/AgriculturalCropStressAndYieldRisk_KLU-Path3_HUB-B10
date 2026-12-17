@@ -1,0 +1,34 @@
+issue,deliveries,fraction
+Invalid or ambiguous timestamp,12970,0.02594
+Timestamp: impossible calendar date (2026-02-30),3714,0.007428
+Timestamp: ambiguous/corrupted format (03/04/2026 09:00),3666,0.007332
+Timestamp: unknown,3590,0.00718
+Timestamp: conflicting_delivery,2000,0.004
+Additional byte identical copy,8157,0.016314
+Rows in conflicting ID sets,5094,0.010188
+Timestamp reversal in delivery order,3872,0.007744
+soil_moisture_pct absent,2180,0.00436
+soil_moisture_pct malformed or outside bounds,4196,0.008392
+soil_moisture_pct numeric string recovered,4419,0.008838
+air_temperature_c absent,2160,0.00432
+air_temperature_c malformed or outside bounds,2294,0.004588
+air_temperature_c numeric string recovered,4385,0.00877
+rainfall_mm absent,2077,0.004154
+rainfall_mm malformed or outside bounds,2204,0.004408
+rainfall_mm numeric string recovered,4376,0.008752
+canopy_index absent,2244,0.004488
+canopy_index malformed or outside bounds,2170,0.00434
+canopy_index numeric string recovered,4388,0.008776
+growth_day absent,2211,0.004422
+growth_day malformed or outside bounds,2255,0.00451
+growth_day numeric string recovered,4512,0.009024
+yield_loss_pct_next_7d absent,0,0.0
+yield_loss_pct_next_7d malformed or outside bounds,0,0.0
+yield_loss_pct_next_7d numeric string recovered,0,0.0
+Strict stress label unavailable,10908,0.021816
+Missing patch,391068,0.782136
+Ragged patch,11226,0.022452
+Blank or NA note,5529,0.011058
+Instruction-like note,5404,0.010808
+Unrecognized crop,3657,0.007314
+Unverified farm,11021,0.022042
